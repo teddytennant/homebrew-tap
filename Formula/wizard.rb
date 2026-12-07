@@ -5,32 +5,32 @@ class Wizard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.11.28/wizard-aarch64-apple-darwin.tar.gz"
-      sha256 "392fd1f423127cb82a3ed3106aa3c8ebe416226129461e21e1f0b51babeed600"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.7/wizard-aarch64-apple-darwin.tar.gz"
+      sha256 "771a17f3f651061046f4c6e3e1d52b69a7a7686f2a2416e3d6ef7bd307a14470"
     end
     on_intel do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.11.28/wizard-x86_64-apple-darwin.tar.gz"
-      sha256 "33ee37cf13e1716e3913df1783b92575425382f990524ea3f813661ae244b172"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.7/wizard-x86_64-apple-darwin.tar.gz"
+      sha256 "c784776caa076274701adfd41c06d83b5590ebbecb4ea925ee95b09b9c480ccd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.11.28/wizard-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "84ead34f965dfd117bb0d6462e3e4b7bff0441b17bff8f9ea7ef68e39c5e5028"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.7/wizard-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a6de667c20faec586cc90787d2152b5b0477f2aa67f5d7e58816d6384260cbaa"
     end
     on_intel do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.11.28/wizard-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "88bce5e9d649e1484dc0caa7f9d85289b469bfd452d80a6b1ed04402a241c0cf"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.7/wizard-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "003ed69980c5fff3dd19d84fa5ee19e5a6f9270d67f917cfd8a84da06827ff20"
     end
   end
 
   def install
-    bin.install "wizard", "wizard-ui-opencode", "wizard-ui-pi", "wizard-ui-codex", "wizard-ui-grok",
-                "wizard-ui-jcode", "wizard-ui-claude"
+    bin.install "wizard", "wizard-ui-opencode", "wizard-ui-pi", "wizard-ui-codex",
+                "wizard-ui-grok", "wizard-ui-claude", "wizard-tui"
   end
 
   test do
-    assert_match(/^wizard 2026\.11\.28$/, shell_output("#{bin}/wizard --version"))
+    assert_match(/^wizard 2026\.12\.7$/, shell_output("#{bin}/wizard --version"))
   end
 end
