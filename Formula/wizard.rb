@@ -5,23 +5,23 @@ class Wizard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.15/wizard-aarch64-apple-darwin.tar.gz"
-      sha256 "744ab0e0a54880a4c04d61f39863ffcd11e5b82b2f6aaee07f97e61cf39c4993"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.16/wizard-aarch64-apple-darwin.tar.gz"
+      sha256 "1c8451ead39040b4a05cd20b592dcf8a13426fa92bfdd12c5597faf32c9456c8"
     end
     on_intel do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.15/wizard-x86_64-apple-darwin.tar.gz"
-      sha256 "5f0ce5ead5385f848f898a4b8eb89cde75d7ca5b83b399181445316b79b2b808"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.16/wizard-x86_64-apple-darwin.tar.gz"
+      sha256 "df5e51ddc1744053c614db8de7a7094f09cb969b57001a20724b0abb85cc74c0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.15/wizard-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "10f0ca5db672769d1d311d9310e548d038d4e15e70ba9f396a4e7bb564288908"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.16/wizard-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7bf6cc1ec6d411a279628d403a9085c4bfb1cc8c10c512a0f0a6348af924eedc"
     end
     on_intel do
-      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.15/wizard-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e9b3dd5f5ecaadb93a5317ddd329f2769c29f3efe6e56a3e639642e375e1a7a4"
+      url "https://github.com/teddytennant/wizard/releases/download/v2026.12.16/wizard-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "01d390a4dd1a5db6ddd7f7e1399261bff091c55f5767b3be665c7fe1a27e3b81"
     end
   end
 
@@ -31,6 +31,6 @@ class Wizard < Formula
   end
 
   test do
-    assert_match(/^wizard 2026\.12\.15$/, shell_output("#{bin}/wizard --version"))
+    assert_match(/^wizard 2026\.12\.16$/, shell_output("#{bin}/wizard --version"))
   end
 end
